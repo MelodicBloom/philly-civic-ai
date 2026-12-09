@@ -1,0 +1,56 @@
+{
+  "source_sha256": "ccc67c56677aa9e8af8bfe305f1f86ba0c810c1acaf02405a9abe5fa62d87d57",
+  "source_bytes": 80041,
+  "source_untouched": true,
+  "candidate": true,
+  "browser": "158.0.8127.0",
+  "software_rendering": true,
+  "results": {
+    "desktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "chart_temperature_points": 12,
+      "matching_chart_anomaly_table_rows": 12,
+      "drawer_focus_on_open": true,
+      "drawer_tab_containment": true,
+      "drawer_shift_tab_inside": true,
+      "drawer_focus_return": true,
+      "drawer_escape": true,
+      "region_export_rows": 4,
+      "csv_filename": "flourishing-earth-demo-reef-regions.csv",
+      "csv_sha256": "cff4d821087d76d935bbac56bcc5fc06e08609aced80f58f06146440b2b262cd",
+      "horizontal_overflow_pixels": 0,
+      "errors": [],
+      "invalid_reports_problem": true,
+      "invalid_export_rejected": true,
+      "invalid_csv_contains_999": null,
+      "blocked_external_requests": 2,
+      "source_button": "Data provenance"
+    },
+    "mobile": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "chart_temperature_points": 12,
+      "matching_chart_anomaly_table_rows": 12,
+      "drawer_focus_on_open": true,
+      "drawer_tab_containment": true,
+      "drawer_shift_tab_inside": true,
+      "drawer_focus_return": true,
+      "drawer_escape": true,
+      "region_export_rows": 4,
+      "csv_filename": "flourishing-earth-demo-reef-regions.csv",
+      "csv_sha256": "cff4d821087d76d935bbac56bcc5fc06e08609aced80f58f06146440b2b262cd",
+      "horizontal_overflow_pixels": 0,
+      "errors": [],
+      "invalid_reports_problem": true,
+      "invalid_export_rejected": true,
+      "invalid_csv_contains_999": null,
+      "blocked_external_requests": 2,
+      "source_button": "Data provenance"
+    }
+  }
+}
